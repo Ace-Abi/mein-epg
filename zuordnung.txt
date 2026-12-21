@@ -1,8 +1,8 @@
-Stand UTC: 2026-12-20 19:23
+Stand UTC: 2026-12-21 10:50
 Insgesamt: 278 unterschiedliche Sender-IDs
 EPG gefunden: 193 Sender-IDs
 Nicht gefunden: 85 Sender-IDs
-Programme: 22830
+Programme: 21877
 
 QUELLEN
 EPGShare Türkei: 55 neue Sender-IDs zugeordnet
