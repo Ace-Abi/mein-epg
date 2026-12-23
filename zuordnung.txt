@@ -1,15 +1,15 @@
-Stand UTC: 2026-12-22 20:53
+Stand UTC: 2026-12-23 10:23
 Insgesamt: 278 unterschiedliche Sender-IDs
-EPG gefunden: 193 Sender-IDs
-Nicht gefunden: 85 Sender-IDs
-Programme: 23243
+EPG gefunden: 185 Sender-IDs
+Nicht gefunden: 93 Sender-IDs
+Programme: 20686
 
 QUELLEN
 EPGShare Türkei: 55 neue Sender-IDs zugeordnet
 EPGShare Deutschland: 90 neue Sender-IDs zugeordnet
 EPGShare Österreich: 11 neue Sender-IDs zugeordnet
-IPTV-EPG Türkei: 24 neue Sender-IDs zugeordnet
-IPTV-EPG Deutschland: 13 neue Sender-IDs zugeordnet
+IPTV-EPG Türkei: 17 neue Sender-IDs zugeordnet
+IPTV-EPG Deutschland: 12 neue Sender-IDs zugeordnet
 NICHT ERREICHBAR: IPTV-org Türkei TV+: HTTP Error 404: Not Found
 NICHT ERREICHBAR: IPTV-org Türkei Digiturk: HTTP Error 404: Not Found
 NICHT ERREICHBAR: IPTV-org Türkei D-Smart: HTTP Error 404: Not Found
@@ -34,7 +34,6 @@ atv.at <- ATV.at [EPGShare Österreich]
 atv.tr <- ATV.tr [EPGShare Türkei]
 atv2.at <- ATV2.at [EPGShare Österreich]
 babytv.tr <- BABY.TV.tr [EPGShare Türkei]
-bbcearth.tr <- BBCEARTH.tr [IPTV-EPG Türkei]
 beinsports3.tr <- beINSPORTS3.tr [IPTV-EPG Türkei]
 beinsports4.tr <- beINSPORTS4.tr [IPTV-EPG Türkei]
 beinsportshaber.tr <- Bein.Sports.Haber.tr [EPGShare Türkei]
@@ -59,19 +58,15 @@ discoverychannel.tr <- DiscoveryChannel.tr [IPTV-EPG Türkei]
 discoveryid.tr <- DISCOVERY.ID.tr [EPGShare Türkei]
 disneychannel.de <- Disney.Channel.de [EPGShare Deutschland]
 disneyjunior.tr <- DisneyJunior.tr [IPTV-EPG Türkei]
-dizismartmax.tr <- DiziSmartMax.tr [IPTV-EPG Türkei]
-dizismartpremium.tr <- DiziSmartPremium.tr [IPTV-EPG Türkei]
 dmax.de <- DMAX.de [EPGShare Deutschland]
 dmax.tr <- DMAX.tr [EPGShare Türkei]
 dokusat.de <- dokusat.de [IPTV-EPG Deutschland]
-eentertainment.de <- E_Entertainment.de [IPTV-EPG Deutschland]
 esports1.de <- eSports1.de [EPGShare Deutschland]
 eurosport1.de <- Eurosport.1.de [EPGShare Deutschland]
 eurosport1.tr <- Eurosport1.tr [IPTV-EPG Türkei]
 eurosport2.de <- Eurosport.2.de [EPGShare Deutschland]
 eurosport2.tr <- Eurosport2.tr [IPTV-EPG Türkei]
 fbtv.tr <- FBTV.tr [IPTV-EPG Türkei]
-filmbox.tr <- FilmBox.tr [IPTV-EPG Türkei]
 fox.tr <- FOX.tr [EPGShare Türkei]
 geotelevision.de <- GEO.Television.de [EPGShare Deutschland]
 haberglobal.tr <- HABERGLOBAL.tr [IPTV-EPG Türkei]
@@ -92,8 +87,6 @@ mdr.de <- MDR.de [EPGShare Deutschland]
 minikacocuk.tr <- MİNİKA.ÇOCUK.tr [EPGShare Türkei]
 minikago.tr <- MİNİKA.GO.tr [EPGShare Türkei]
 motorvision.de <- Motorvision+.de [EPGShare Deutschland]
-moviesmartclassic.tr <- MovieSmartClassic.tr [IPTV-EPG Türkei]
-moviesmartturk.tr <- MovieSmartTurk.tr [IPTV-EPG Türkei]
 n24doku.at <- N24.DOKU.at [EPGShare Österreich]
 n24doku.de <- N24.DOKU.de [EPGShare Deutschland]
 natgeo.de <- NationalGeographic.de [IPTV-EPG Deutschland]
@@ -189,7 +182,6 @@ tlc.de <- TLC.de [EPGShare Deutschland]
 toggoplus.de <- TOGGO.plus.de [EPGShare Deutschland]
 trt1.tr <- TRT.1.tr [EPGShare Türkei]
 trt2.tr <- TRT2.tr [IPTV-EPG Türkei]
-trt4k.tr <- TRT4K.tr [IPTV-EPG Türkei]
 trtavaz.tr <- TRTAVAZ.tr [IPTV-EPG Türkei]
 trtbelgesel.tr <- TRT.BELGESEL.tr [EPGShare Türkei]
 trtmuzik.tr <- TRT.MÜZİK.tr [EPGShare Türkei]
@@ -216,6 +208,7 @@ OHNE ZUORDNUNG
 automotorundsportchannel.de | DE: AUTO MOTOR SPORT HD
 axn.de | DE: AXN BLACK FHD
 aÃ¶sunnahalnabawiyah.tr | TR: AL SUNNAH AL NABAWIYAH HD
+bbcearth.tr | TR: BBC EARTH FHD
 beingurme.tr | TR: BE*IN GURME HD
 beiniz.tr | TR: be*IN IZ FHD
 beinmoviespremier.tr | TR: BE*IN MOVIES PREMIER FHD
@@ -227,10 +220,14 @@ beinsports5.tr | TR: bE*IN SPORTS 5 HD
 boomerang.de | DE: CARTOONITO HD
 crimeplusinvestigation.de | DE: CRIME INVESTIGATION
 discoverychannel.de | DE: DISCOVERY HD
+dizismartmax.tr | TR: DIZI SMART MAX FHD
+dizismartpremium.tr | TR: DIZI SMART PREMIUM HD
 dreamturk.tr | TR: DREAM TURK HD
 ducktv.tr | TR: DUCK TV
+eentertainment.de | DE: E! ENTERTAINMENT HEVC
 eurod.tr | TR: EURO D
 euronews.de | DE: EURONEWS GERMANY HD
+filmbox.tr | TR: FILMSCREEN FHD
 fxnetwork.tr | TR: FX FHD
 gstv.tr | TR: GS TV HD
 halk.tr | TR: HALK TV FHD
@@ -244,6 +241,8 @@ kozatv.tr | TR: KOZA TV  HD
 kralpop.tr | TR: KRAL POP HD
 kronetv.at | AT: KRONE TV á´´á´°
 meltemtv.tr | TR: MELTEM TV
+moviesmartclassic.tr | TR: MOVÄ°E SMART CLASSÄ°C FHD
+moviesmartturk.tr | TR: MOVÄ°E SMART TURK FHD
 nickelodeonhd.tr | TR: NICKELODEON HD
 nicktoons.tr | TR: NICKTOONS
 oe24tv.ay | AT: OE24 TV á´´á´°
@@ -286,6 +285,7 @@ sport1plus.de | DE: SPORT 1 + FHD
 sportdigital.de | DE: SPORTDIGITAL FUSSBALL FHD
 taraftar1.tr | TR: be*IN SPORTS 1 SD
 taraftar2.tr | TR: be*IN SPORTS 2 HD
+trt4k.tr | TRT 4K
 trtdiyanet.tr | TR: DIYANET TV
 tv5.tr | TR: TV5
 universal.de | DE: UNIVERSAL TV HD
