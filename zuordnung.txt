@@ -1,15 +1,15 @@
-Stand UTC: 2026-12-25 10:46
+Stand UTC: 2026-12-25 20:38
 Insgesamt: 278 unterschiedliche Sender-IDs
-EPG gefunden: 185 Sender-IDs
-Nicht gefunden: 93 Sender-IDs
-Programme: 19700
+EPG gefunden: 207 Sender-IDs
+Nicht gefunden: 71 Sender-IDs
+Programme: 25055
 
 QUELLEN
 EPGShare Türkei: 55 neue Sender-IDs zugeordnet
 EPGShare Deutschland: 90 neue Sender-IDs zugeordnet
 EPGShare Österreich: 11 neue Sender-IDs zugeordnet
-IPTV-EPG Türkei: 17 neue Sender-IDs zugeordnet
-IPTV-EPG Deutschland: 12 neue Sender-IDs zugeordnet
+IPTV-EPG Türkei: 33 neue Sender-IDs zugeordnet
+IPTV-EPG Deutschland: 18 neue Sender-IDs zugeordnet
 NICHT ERREICHBAR: IPTV-org Türkei TV+: HTTP Error 404: Not Found
 NICHT ERREICHBAR: IPTV-org Türkei Digiturk: HTTP Error 404: Not Found
 NICHT ERREICHBAR: IPTV-org Türkei D-Smart: HTTP Error 404: Not Found
@@ -18,6 +18,7 @@ NICHT ERREICHBAR: IPTV-org Österreich: HTTP Error 404: Not Found
 
 ZUGEORDNET (eigene ID <- Quell-ID)
 13thstreet.de <- 13THSTREET.de [IPTV-EPG Deutschland]
+24.tr <- 24.tr [IPTV-EPG Türkei]
 360.tr <- 360.tr [EPGShare Türkei]
 3sat.de <- 3sat.de [EPGShare Deutschland]
 a2tv.tr <- A2.tr [EPGShare Türkei]
@@ -44,6 +45,7 @@ beyaztv.tr <- BEYAZ.TV.tr [EPGShare Türkei]
 bibeltv.de <- Bibel.TV.de [EPGShare Deutschland]
 bild.de <- DF1.de [EPGShare Deutschland]
 bloomberght.tr <- BLOOMBERG.HT.tr [EPGShare Türkei]
+boomerang.de <- boomerang.de [IPTV-EPG Deutschland]
 br.de <- BR.de [EPGShare Deutschland]
 cartoonito.tr <- Cartoonito.tr [IPTV-EPG Türkei]
 cartoonnetwork.de <- Cartoon.Network.de [EPGShare Deutschland]
@@ -54,6 +56,7 @@ davinci.tr <- DaVinci.tr [IPTV-EPG Türkei]
 dazn1.de <- DAZN.1.de [EPGShare Deutschland]
 dazn2.de <- DAZN.2.de [EPGShare Deutschland]
 deluxemusic.de <- DELUXE.MUSIC.de [EPGShare Deutschland]
+discoverychannel.de <- discoverychannel.de [IPTV-EPG Deutschland]
 discoverychannel.tr <- DiscoveryChannel.tr [IPTV-EPG Türkei]
 discoveryid.tr <- DISCOVERY.ID.tr [EPGShare Türkei]
 disneychannel.de <- Disney.Channel.de [EPGShare Deutschland]
@@ -61,7 +64,10 @@ disneyjunior.tr <- DisneyJunior.tr [IPTV-EPG Türkei]
 dmax.de <- DMAX.de [EPGShare Deutschland]
 dmax.tr <- DMAX.tr [EPGShare Türkei]
 dokusat.de <- dokusat.de [IPTV-EPG Deutschland]
+dreamturk.tr <- dreamturk.tr [IPTV-EPG Türkei]
+ducktv.tr <- ducktv.tr [IPTV-EPG Türkei]
 esports1.de <- eSports1.de [EPGShare Deutschland]
+euronews.de <- euronews.de [IPTV-EPG Deutschland]
 eurosport1.de <- Eurosport.1.de [EPGShare Deutschland]
 eurosport1.tr <- Eurosport1.tr [IPTV-EPG Türkei]
 eurosport2.de <- Eurosport.2.de [EPGShare Deutschland]
@@ -71,25 +77,32 @@ fox.tr <- FOX.tr [EPGShare Türkei]
 geotelevision.de <- GEO.Television.de [EPGShare Deutschland]
 haberglobal.tr <- HABERGLOBAL.tr [IPTV-EPG Türkei]
 haberturk.tr <- HABERTÜRK.tr [EPGShare Türkei]
+halk.tr <- halk.tr [IPTV-EPG Türkei]
 hgtv.de <- HGTV.de [IPTV-EPG Deutschland]
 history.de <- HISTORY.de [IPTV-EPG Deutschland]
 hr.de <- HR.de [EPGShare Deutschland]
 hse24.de <- HSE24.de [IPTV-EPG Deutschland]
 kabel1.de <- kabel.eins.de [EPGShare Deutschland]
 kabeleinsdoku.de <- kabel.eins.Doku.de [EPGShare Deutschland]
+kanal26.tr <- kanal26.tr [IPTV-EPG Türkei]
+kanal33.tr <- kanal33.tr [IPTV-EPG Türkei]
 kanal7.tr <- KANAL.7.tr [EPGShare Türkei]
 kanald.tr <- KANAL.D.tr [EPGShare Türkei]
+kanalv.tr <- kanalv.tr [IPTV-EPG Türkei]
 kika.de <- KIKA.de [EPGShare Deutschland]
+kinowelt.de <- kinowelt.de [IPTV-EPG Deutschland]
+kralpop.tr <- kralpop.tr [IPTV-EPG Türkei]
 ktv.de <- K-TV.de [EPGShare Deutschland]
 linetv.tr <- LINETV.tr [EPGShare Türkei]
 marcopolotv.de <- Marco.Polo.TV.de [EPGShare Deutschland]
 mdr.de <- MDR.de [EPGShare Deutschland]
+meltemtv.tr <- meltemtv.tr [IPTV-EPG Türkei]
 minikacocuk.tr <- MİNİKA.ÇOCUK.tr [EPGShare Türkei]
 minikago.tr <- MİNİKA.GO.tr [EPGShare Türkei]
 motorvision.de <- Motorvision+.de [EPGShare Deutschland]
 n24doku.at <- N24.DOKU.at [EPGShare Österreich]
 n24doku.de <- N24.DOKU.de [EPGShare Deutschland]
-natgeo.de <- NationalGeographic.de [IPTV-EPG Deutschland]
+natgeo.de <- natgeo.de [IPTV-EPG Deutschland]
 natgeo.tr <- NATIONAL.GEOGRAPHIC.tr [EPGShare Türkei]
 natgeowild.de <- NAT.GEO.WILD.de [EPGShare Deutschland]
 natgeowild.tr <- NATIONAL.GEOGRAPHIC.WILD.tr [EPGShare Türkei]
@@ -97,6 +110,7 @@ ndr.de <- NDR.de [EPGShare Deutschland]
 nickjr.de <- Nick.Jr..de [EPGShare Deutschland]
 nickjr.tr <- NickJr.tr [IPTV-EPG Türkei]
 nicktoons.de <- Nicktoons.de [EPGShare Deutschland]
+nicktoons.tr <- nicktoons.tr [IPTV-EPG Türkei]
 nowus.de <- NOW.US.de [EPGShare Deutschland]
 ntv.de <- ntv.de [EPGShare Deutschland]
 ntv.tr <- NTV.tr [EPGShare Türkei]
@@ -107,6 +121,7 @@ orf2.de <- ORF.2.de [EPGShare Deutschland]
 orf3.at <- ORF.3.at [EPGShare Österreich]
 orfsport.at <- ORF.SPORT.at [EPGShare Österreich]
 phoenix.de <- PHOENIX.de [EPGShare Deutschland]
+powertv.tr <- powertv.tr [IPTV-EPG Türkei]
 pro7.de <- ProSieben.de [EPGShare Deutschland]
 prosiebenfun.de <- ProSieben.Fun.de [EPGShare Deutschland]
 prosiebenmaxx.de <- ProSieben.MAXX.de [EPGShare Deutschland]
@@ -125,7 +140,9 @@ sat1.at <- SAT.1.at [EPGShare Österreich]
 sat1.de <- SAT.1.de [EPGShare Deutschland]
 sat1emotions.de <- SAT.1.emotions.de [EPGShare Deutschland]
 sat1gold.de <- SAT.1.Gold.de [EPGShare Deutschland]
+semerkand.tr <- semerkand.tr [IPTV-EPG Türkei]
 servustv.at <- SERVUS.TV.at [EPGShare Österreich]
+showmax.tr <- showmax.tr [IPTV-EPG Türkei]
 showtv.tr <- SHOW.TV.tr [EPGShare Türkei]
 silverline.de <- Silverline.de [EPGShare Deutschland]
 sinema1001hd.tr <- SİNEMA.1001.HD.tr [EPGShare Türkei]
@@ -144,6 +161,7 @@ sixx.de <- sixx.de [EPGShare Deutschland]
 skyatlantic.de <- SkyAtlantic.de [IPTV-EPG Deutschland]
 skycinemaaction.de <- SkyCinemaAction.de [IPTV-EPG Deutschland]
 skycinemaclassics.de <- SkyCinemaClassics.de [IPTV-EPG Deutschland]
+skycinemafamily.de <- skycinemafamily.de [IPTV-EPG Deutschland]
 skycinemahighlights.de <- SkyCinemaHighlights.de [IPTV-EPG Deutschland]
 skykrimi.de <- Sky.Krimi.de [EPGShare Deutschland]
 skyreplay.de <- sky.replay.de [EPGShare Deutschland]
@@ -184,18 +202,22 @@ trt1.tr <- TRT.1.tr [EPGShare Türkei]
 trt2.tr <- TRT2.tr [IPTV-EPG Türkei]
 trtavaz.tr <- TRTAVAZ.tr [IPTV-EPG Türkei]
 trtbelgesel.tr <- TRT.BELGESEL.tr [EPGShare Türkei]
+trtdiyanet.tr <- trtdiyanet.tr [IPTV-EPG Türkei]
 trtmuzik.tr <- TRT.MÜZİK.tr [EPGShare Türkei]
 trtspor.tr <- TRT.SPOR.tr [EPGShare Türkei]
 trtsporyildiz.tr <- TRTSPORYILDIZ.tr [IPTV-EPG Türkei]
 trtturk.tr <- TRT.TÜRK.tr [EPGShare Türkei]
 trtworld.tr <- TRTWorld.tr [IPTV-EPG Türkei]
+tv5.tr <- tv5.tr [IPTV-EPG Türkei]
 tv8.tr <- TV8.tr [EPGShare Türkei]
 tv85.tr <- TV8,5.tr [IPTV-EPG Türkei]
 tvnet.tr <- TVNET.tr [EPGShare Türkei]
 ulketv.tr <- ÜLKE.TV.tr [EPGShare Türkei]
 ulusalkanal.tr <- ULUSAL.KANAL.tr [EPGShare Türkei]
 viasatexplore.tr <- VIASAT.EXPLORE.tr [EPGShare Türkei]
+viasathistory.tr <- viasathistory.tr [IPTV-EPG Türkei]
 vox.de <- VOX.de [EPGShare Deutschland]
+waidwerk.de <- waidwerk.de [IPTV-EPG Deutschland]
 wdr.de <- WDR.de [EPGShare Deutschland]
 welt.de <- WELT.de [EPGShare Deutschland]
 weltderwunder.de <- WeltderWunder.de [IPTV-EPG Deutschland]
@@ -204,7 +226,6 @@ zdfinfo.de <- ZDFinfo.de [EPGShare Deutschland]
 zdfneo.de <- ZDFneo.de [EPGShare Deutschland]
 
 OHNE ZUORDNUNG
-24.tr | TR: HT SPOR HD
 automotorundsportchannel.de | DE: AUTO MOTOR SPORT HD
 axn.de | DE: AXN BLACK FHD
 aÃ¶sunnahalnabawiyah.tr | TR: AL SUNNAH AL NABAWIYAH HD
@@ -217,41 +238,25 @@ beinseriescomedy.tr | TR: bE*IN SERIES 1 FHD
 beinseriesscifi.tr | TR: bE*IN SERIES 2 FHD
 beinseriesvice.tr | TR: BE*IN SERIES 3 FHD
 beinsports5.tr | TR: bE*IN SPORTS 5 HD
-boomerang.de | DE: CARTOONITO HD
 crimeplusinvestigation.de | DE: CRIME INVESTIGATION
-discoverychannel.de | DE: DISCOVERY HD
 dizismartmax.tr | TR: DIZI SMART MAX FHD
 dizismartpremium.tr | TR: DIZI SMART PREMIUM HD
-dreamturk.tr | TR: DREAM TURK HD
-ducktv.tr | TR: DUCK TV
 eentertainment.de | DE: E! ENTERTAINMENT HEVC
 eurod.tr | TR: EURO D
-euronews.de | DE: EURONEWS GERMANY HD
 filmbox.tr | TR: FILMSCREEN FHD
 fxnetwork.tr | TR: FX FHD
 gstv.tr | TR: GS TV HD
-halk.tr | TR: HALK TV FHD
 hse24extra.de | DE: HSE 24 EXTRA HD
 kabeleinsclassic.de | DE: KABEL 1 CLASSICS
-kanal26.tr | TR: KANAL 26
-kanal33.tr | TR: KANAL 33
-kanalv.tr | TR: Kanal V
-kinowelt.de | DE: KINOWELT HD
 kozatv.tr | TR: KOZA TV  HD
-kralpop.tr | TR: KRAL POP HD
 kronetv.at | AT: KRONE TV á´´á´°
-meltemtv.tr | TR: MELTEM TV
 moviesmartclassic.tr | TR: MOVÄ°E SMART CLASSÄ°C FHD
 moviesmartturk.tr | TR: MOVÄ°E SMART TURK FHD
 nickelodeonhd.tr | TR: NICKELODEON HD
-nicktoons.tr | TR: NICKTOONS
 oe24tv.ay | AT: OE24 TV á´´á´°
-powertv.tr | TR: POWER HD
 riceotv.de | DE: RiC HD
 romance.de | DE: SKY ROMANCE TV
 schautv.at | AT: SCHAU TV á´´á´°
-semerkand.tr | TR: SEMERKAND TV HD
-showmax.tr | TR: SHOW MAX
 sixxaustria.at | AT: SIXX AUSTRIA á´´á´°
 sky1.de | DE: SKY ONE HD
 skybundesliga.de | DE: SKY BUNDESLIGA HD
@@ -265,7 +270,6 @@ skybundesliga6.de | DE: SKY BUNDESLIGA 6 HD ( Only During Live Matches )
 skybundesliga7.de | DE: SKY BUNDESLIGA 7 HD ( Only During Live Matches )
 skybundesliga8.de | DE: SKY BUNDESLIGA 8 HD ( Only During Live Matches )
 skybundesliga9.de | DE: SKY BUNDESLIGA 9 HD ( Only During Live Matches )
-skycinemafamily.de | DE: SKY CINEMA FAMILY HD
 skycinemapremieren.de | DE: SKY CINEMA PREMIEREN HD
 skycinemaspecial.de | DE: SKY CINEMA SPECIAL HEVC
 skycrimehd.de | DE: SKY CRIME HD
@@ -286,12 +290,8 @@ sportdigital.de | DE: SPORTDIGITAL FUSSBALL FHD
 taraftar1.tr | TR: be*IN SPORTS 1 SD
 taraftar2.tr | TR: be*IN SPORTS 2 HD
 trt4k.tr | TRT 4K
-trtdiyanet.tr | TR: DIYANET TV
-tv5.tr | TR: TV5
 universal.de | DE: UNIVERSAL TV HD
 vav.tr | TR: VAV TV
-viasathistory.tr | TR: ViASAT HiSTORY FHD
-waidwerk.de | DE: WAIDWERK HD+
 warnercomedy.de | DE: WARNER TV COMEDY HD
 warnerfilm.de | DE: WARNER TV FILM HD
 warnerserie.de | DE: WARNER TV SERIE HD
